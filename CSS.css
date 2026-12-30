@@ -335,3 +335,21 @@ section[id], footer[id] { scroll-margin-top: 86px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+/* Botão de tema com contraste no modo escuro */
+:root[data-theme="dark"] .theme-toggle {
+  background: #e7b18e;
+  color: #172019;
+  border: 1px solid #f2c5a5;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .25);
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-icon {
+  color: #172019;
+}
+
+:root[data-theme="dark"] .theme-toggle:hover {
+  background: #f2c5a5;
+  border-color: #fff;
+  color: #172019;
+  transform: translateY(-1px);
+}
