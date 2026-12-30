@@ -1,4 +1,4 @@
-/* Patinhas Felizes — estilos responsivos */
+
 :root {
   --cream: #f8f4eb;
   --paper: #fffdf8;
@@ -205,7 +205,7 @@ section[id], footer[id] { scroll-margin-top: 86px; }
 .toast { position: fixed; z-index: 100; right: 20px; bottom: 88px; left: 20px; width: fit-content; max-width: min(460px, calc(100% - 40px)); margin-inline: auto; padding: 14px 18px; border: 1px solid rgba(255,255,255,.12); border-radius: 13px; background: #1d3022; color: white; box-shadow: var(--shadow); font-size: 12px; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 3px solid #e2a35c; outline-offset: 4px; }
-/* Tema escuro — acionado pelo botão do cabeçalho e salvo neste navegador. */
+
 :root[data-theme="dark"] {
   --cream: #171e18;
   --paper: #202a21;
@@ -335,7 +335,7 @@ section[id], footer[id] { scroll-margin-top: 86px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
-/* Botão de tema com contraste no modo escuro */
+
 :root[data-theme="dark"] .theme-toggle {
   background: #e7b18e;
   color: #172019;
