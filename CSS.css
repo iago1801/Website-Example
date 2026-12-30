@@ -353,3 +353,16 @@ section[id], footer[id] { scroll-margin-top: 86px; }
   color: #172019;
   transform: translateY(-1px);
 }
+
+:root[data-theme="dark"] .contact-copy .button-light {
+  background: #e7b18e;
+  color: #172019;
+  border: 1px solid #f2c5a5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+:root[data-theme="dark"] .contact-copy .button-light:hover {
+  background: #f2c5a5;
+  color: #172019;
+  border-color: #fff;
+}
