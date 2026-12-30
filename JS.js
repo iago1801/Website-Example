@@ -1,5 +1,4 @@
-// Patinhas Felizes — funcionalidades sem banco de dados.
-// Configure o WhatsApp abaixo: somente números, com 55 + DDD + telefone.
+
 const WHATSAPP = ""; // Exemplo: "5511999999999"
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -8,11 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const nav = document.getElementById("menu-principal");
   let toastTimer;
 
-  // Ano automático no rodapé.
+ 
   const year = document.getElementById("ano-atual");
   if (year) year.textContent = new Date().getFullYear();
 
-  // Alternância entre tema claro e escuro. A preferência fica salva neste navegador.
+ 
   const themeButton = document.querySelector(".theme-toggle");
   const themeIcon = themeButton?.querySelector(".theme-icon");
   const themeLabel = themeButton?.querySelector(".theme-label");
@@ -62,7 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Links de contato: abrem o WhatsApp quando o número estiver configurado.
+ 
   document.querySelectorAll("[data-zap]").forEach(link => {
     link.addEventListener("click", event => {
       event.preventDefault();
@@ -85,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
     toastTimer = window.setTimeout(() => { toast.hidden = true; }, 4500);
   }
 
-  // Seletor de porte e preços ilustrativos.
+
   const sizeButtons = document.querySelectorAll(".size-selector button");
   const bathPrice = document.getElementById("valor-banho");
   const groomPrice = document.getElementById("valor-tosa");
@@ -106,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Comparador antes/depois: funciona com mouse, toque e teclado.
+  
   const range = document.getElementById("controle-comparacao");
   const comparison = document.getElementById("comparacao");
   if (range && comparison) {
